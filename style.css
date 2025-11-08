@@ -1,0 +1,99 @@
+/* General styling */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #1c92d2, #f2fcfe);
+  color: #222;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* Main container */
+.container {
+  max-width: 800px;
+  background: #fff;
+  padding: 40px;
+  margin: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+/* Heading styles */
+h1 {
+  color: #2b3a67;
+  font-size: 2.5em;
+  margin-bottom: 20px;
+  animation: slideIn 1s ease-in-out;
+}
+
+/* Image styling */
+.image-box img {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.25);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.image-box img:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 30px rgba(0, 128, 255, 0.5);
+}
+
+/* Message text */
+.message {
+  color: #333;
+  line-height: 1.7;
+  font-size: 1.1em;
+  margin-top: 30px;
+  transition: color 0.5s;
+}
+
+.message:hover {
+  color: #0c77f8;
+}
+
+/* Highlighted words */
+.highlight {
+  color: #0078d7;
+  font-weight: bold;
+}
+
+/* Thanks section */
+.thanks {
+  margin-top: 40px;
+}
+
+.thanks h2 {
+  color: #0078d7;
+  font-size: 1.8em;
+}
+
+.number {
+  color: #27ae60;
+  font-weight: bold;
+}
+
+/* Footer */
+footer {
+  margin-bottom: 20px;
+  color: #444;
+  font-size: 0.9em;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
